@@ -3,7 +3,7 @@ This project uses the **UCI Heart Disease Dataset** to build a machine learning 
 
 ---
 
-## 📊 Dataset
+## 📊 Dataset 
 - Source: UCI Heart Disease Dataset  
 - Target variable: Heart Disease (0 = Absence, 1 = Presence)  
 - Features: Age, Sex, Chest pain type, BP, Cholesterol, Max HR, ST depression, Vessels, Thallium, etc.  
